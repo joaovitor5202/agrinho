@@ -1,0 +1,404 @@
+/* Custom Reset e Variáveis de Próxima Geração */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+:root {
+    --bg-dark: #0b0f19;
+    --bg-cards: rgba(255, 255, 255, 0.03);
+    --border-glass: rgba(255, 255, 255, 0.08);
+    --primary-neon: #00ffa3;
+    --secondary-green: #05a8aa;
+    --text-pure: #ffffff;
+    --text-muted: #94a3b8;
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-dark);
+}
+
+body {
+    color: var(--text-pure);
+    overflow-x: hidden;
+}
+
+.interface {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Header Flutuante Premium */
+.header {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1200px;
+    background: rgba(11, 15, 25, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--border-glass);
+    border-radius: 20px;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.header .interface {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span:first-child { color: var(--text-pure); }
+.logo span:last-child { color: var(--primary-neon); }
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.menu a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: var(--transition);
+}
+
+.menu a:hover {
+    color: var(--primary-neon);
+}
+
+.btn-menu {
+    background: var(--text-pure);
+    color: var(--bg-dark) !important;
+    padding: 8px 20px;
+    border-radius: 12px;
+}
+
+.btn-menu:hover {
+    background: var(--primary-neon) !important;
+    transform: translateY(-2px);
+}
+
+/* Hero Section Ultra Estilizada */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: radial-gradient(circle at 80% 20%, #05a8aa2b 0%, transparent 40%),
+                radial-gradient(circle at 10% 80%, #00ffa315 0%, transparent 50%),
+                #0b0f19;
+    padding-top: 100px;
+}
+
+.hero-content {
+    max-width: 700px;
+    position: relative;
+    z-index: 2;
+}
+
+.tag-topo {
+    background: rgba(0, 255, 163, 0.1);
+    color: var(--primary-neon);
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(0, 255, 163, 0.2);
+}
+
+.hero-content h2 {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 1.5rem;
+}
+
+.hero-content h2 span {
+    color: var(--primary-neon);
+}
+
+.hero-content p {
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    font-weight: 400;
+}
+
+.cta-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-primary {
+    background: var(--primary-neon);
+    color: var(--bg-dark);
+    text-decoration: none;
+    padding: 16px 32px;
+    border-radius: 14px;
+    font-weight: 700;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 163, 0.4);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid var(--border-glass);
+    color: var(--text-pure);
+    text-decoration: none;
+    padding: 16px 32px;
+    border-radius: 14px;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--text-muted);
+}
+
+/* Divisor de Ondas Moderno */
+.hero-wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.hero-wave svg {
+    position: relative;
+    display: block;
+    width: calc(136% + 1.3px);
+    height: 70px;
+}
+
+.hero-wave .shape-fill {
+    fill: #111827; /* Transição para a próxima seção */
+}
+
+/* Seção Pilares (Glassmorphism Grid) */
+.pilares {
+    background-color: #111827;
+    padding: 120px 0;
+}
+
+.header-secao {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.header-secao span {
+    color: var(--secondary-green);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+.header-secao h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-top: 10px;
+    letter-spacing: -1px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.card {
+    background: var(--bg-cards);
+    border: 1px solid var(--border-glass);
+    padding: 45px 35px;
+    border-radius: 24px;
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(45deg, transparent, rgba(0, 255, 163, 0.03));
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(0, 255, 163, 0.3);
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+.card.destaque .card-icon-wrapper {
+    background: rgba(0, 255, 163, 0.1);
+    color: var(--primary-neon);
+}
+
+.card h4 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Seção de Dados Numéricos */
+.dados-section {
+    padding: 100px 0;
+    background: var(--bg-dark);
+}
+
+.dados-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+}
+
+.dados-txt h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.dados-txt p {
+    color: var(--text-muted);
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+.dados-numeros {
+    display: flex;
+    gap: 2rem;
+}
+
+.numero-box {
+    background: var(--bg-cards);
+    border: 1px solid var(--border-glass);
+    padding: 30px;
+    border-radius: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+.numero-box h5 {
+    font-size: 3rem;
+    color: var(--primary-neon);
+    font-weight: 800;
+}
+
+.numero-box p {
+    color: var(--text-pure);
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+/* Manifesto Imersivo */
+.manifesto {
+    padding: 100px 0 140px 0;
+    background: radial-gradient(circle at 50% 50%, rgba(5, 168, 170, 0.1) 0%, transparent 60%);
+}
+
+.manifesto-card {
+    background: rgba(11, 15, 25, 0.6);
+    border: 1px solid var(--border-glass);
+    backdrop-filter: blur(10px);
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px;
+    border-radius: 32px;
+    text-align: center;
+}
+
+.manifesto-card h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.manifesto-card p {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    font-style: italic;
+}
+
+.autor {
+    display: block;
+    margin-top: 25px;
+    color: var(--primary-neon);
+    font-weight: 600;
+}
+
+/* Footer Minimalista */
+.footer {
+    border-top: 1px solid var(--border-glass);
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    background: #070a12;
+}
+
+/* Responsividade de Alta Performance */
+@media screen and (max-width: 992px) {
+    .hero-content h2 { font-size: 3rem; }
+    .dados-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}
+
+@media screen and (max-width: 768px) {
+    .header { display: none; } /* Oculta menu no mobile para simplificar */
+    .hero { text-align: center; }
+    .cta-group { justify-content: center; flex-direction: column; }
+    .hero-content h2 { font-size: 2.5rem; }
+    .manifesto-card { padding: 30px; }
+    .dados-numeros { flex-direction: column; }
+}
